@@ -20,3 +20,6 @@ Não adicionar fotografias pessoais, bancos de dados, arquivos brutos, credencia
 
 ## Hospedagem
 O workflow em `.github/workflows/pages.yml` prepara a publicação pelo GitHub Pages após commits na branch `main`. É necessário habilitar GitHub Pages com origem **GitHub Actions** nas configurações do repositório, se ainda não estiver habilitado.
+
+
+Última revisão: correção do estado inicial do retrato e da pré-visualização da fotografia selecionada localmente.
