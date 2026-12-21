@@ -35,7 +35,7 @@ Os números e interpretações foram transcritos dos outputs do Notebook 07. A v
 ## Tecnologia e limites
 HTML, CSS e JavaScript estáticos; sem API paga, sem backend e sem IA generativa livre. As respostas são guiadas por tópicos documentados. A voz é sintetizada localmente pelo navegador quando disponível.
 
-O avatar atual é uma ilustração demonstrativa, não uma representação facial fiel. Nenhuma fotografia pessoal é incluída ou publicada nesta versão.
+O avatar é uma ilustração derivada de fotografia de referência mantida em repositório privado. Somente a ilustração foi incorporada à página; a fotografia original não foi publicada.
 
 ## Privacidade
 Este repositório é público. Não adicionar fotografias pessoais, banco SQLite, arquivos brutos, endereços, credenciais ou informações privadas. A documentação técnica completa e os dados permanecem no repositório privado do projeto.
@@ -53,7 +53,7 @@ Os registros administrativos não medem diretamente vulnerabilidade ou gravidade
 O Notebook 07 está no repositório privado do projeto:
 https://github.com/flaviogalindoadsenac-art/projeto-integrador-analise-dados-recife/blob/main/notebooks/07_storytelling_chuvas_defesa_civil.ipynb
 
-O acesso depende de autorização ao repositório privado. A página pública é um resumo de comunicação e não contém o banco, dados brutos ou documentação privada.
+O acesso depende de autorização ao repositório privado. A página pública é um resumo de comunicação e não contém a fotografia original, o banco, dados brutos ou documentação privada.
 
 ## Hospedagem
 O workflow `.github/workflows/pages.yml` publica o conteúdo estático no GitHub Pages após commits na branch `main`.
