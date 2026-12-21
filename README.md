@@ -1,28 +1,59 @@
 # Apresentação — Projeto Integrador Recife
 
-Site estático de apresentação acadêmica: **Flavio Galindo — Agente Especial para Apresentação do Projeto**.
+Apresentação pública e interativa do Projeto Integrador **Chuvas e registros da Defesa Civil no Recife**, desenvolvido por Flavio Galindo.
 
-## Escopo acadêmico atualizado
+## Acessar
+- Site: https://flaviogalindoadsenac-art.github.io/apresentacao-projeto-recife/
+- Repositório desta apresentação: https://github.com/flaviogalindoadsenac-art/apresentacao-projeto-recife
 
-O projeto adotou a **Opção C: notebook com storytelling no Google Colab, Python e Matplotlib**. A apresentação HTML é complementar e comunica objetivo, fontes, validações e limitações. Ela não substitui o notebook técnico.
+## Escopo acadêmico
+A entrega utiliza a **Opção C: notebook com storytelling no Google Colab, Python e Matplotlib**. A página HTML é complementar e não substitui o notebook técnico.
 
-O estudo final concentra-se em medições CEMADEN e registros administrativos da Defesa Civil do município do Recife. A mobilidade/GTFS e o Power BI Desktop não fazem parte do escopo desta entrega.
+O recorte final considera exclusivamente:
+- medições pluviométricas do CEMADEN;
+- registros administrativos da Defesa Civil do município do Recife.
 
-## Como usar
-1. Abra o endereço publicado pelo GitHub Pages.
-2. Toque em **Escolher foto** e selecione a fotografia no dispositivo da apresentação.
-3. A fotografia é guardada somente no armazenamento local daquele navegador; não é enviada a este repositório.
-4. Toque em **Iniciar apresentação** para ouvir a abertura.
-5. A instrutora pode escolher os tópicos ou digitar perguntas. O reconhecimento de voz depende do suporte do navegador.
+Mobilidade/GTFS e Power BI Desktop não integram o escopo desta entrega.
 
-## Tecnologia e custos
-HTML, CSS e JavaScript estáticos; síntese de voz do próprio navegador. Sem API paga, sem vídeo e sem animação de avatar.
+## Conteúdo da apresentação
+A página apresenta cinco análises com indicadores e gráficos:
+1. evolução mensal dos registros da Defesa Civil;
+2. categorias de ocorrência após auditoria e consolidação de variantes de grafia;
+3. distribuição territorial por bairro em 2022 e 2024;
+4. cobertura das medições CEMADEN e coincidência temporal entre fontes;
+5. correlação exploratória nos dias coincidentes.
 
-## Limites
-As respostas são guiadas e baseadas nos tópicos documentados. Esta versão não oferece conversa generativa livre em tempo real. A apresentação deve ser lida como apoio de comunicação, não como fonte independente de validação dos dados.
+Os números e interpretações foram transcritos dos outputs do Notebook 07. A visualização do coeficiente de correlação é uma escala ilustrativa, não substitui o gráfico de dispersão do notebook.
+
+## Como apresentar
+1. Abra o site publicado.
+2. Use **Iniciar apresentação** para ouvir a introdução.
+3. Navegue pelas cinco análises.
+4. Na seção de perguntas, escolha um tópico ou digite uma pergunta.
+5. A narração usa a síntese de voz disponível no navegador. O reconhecimento de fala depende do dispositivo e do navegador.
+
+## Tecnologia e limites
+HTML, CSS e JavaScript estáticos; sem API paga, sem backend e sem IA generativa livre. As respostas são guiadas por tópicos documentados. A voz é sintetizada localmente pelo navegador quando disponível.
+
+O avatar atual é uma ilustração demonstrativa, não uma representação facial fiel. Nenhuma fotografia pessoal é incluída ou publicada nesta versão.
 
 ## Privacidade
-Não adicionar fotografias pessoais, bancos de dados, arquivos brutos, credenciais ou informações privadas a este repositório público. A fotografia do apresentador deve ser selecionada localmente no aparelho utilizado na apresentação.
+Este repositório é público. Não adicionar fotografias pessoais, banco SQLite, arquivos brutos, endereços, credenciais ou informações privadas. A documentação técnica completa e os dados permanecem no repositório privado do projeto.
+
+## Resultados apresentados
+- 170.598 registros da Defesa Civil;
+- 114.260 medições CEMADEN;
+- 28 estações e 126 combinações estação-mês;
+- 153 dias coincidentes entre as fontes;
+- correlação de Pearson exploratória de 0,210 em 153 dias.
+
+Os registros administrativos não medem diretamente vulnerabilidade ou gravidade. Ausência de leitura não significa chuva zero. A soma das medidas de diferentes estações não representa a precipitação média espacial municipal. Correlação não demonstra causalidade. O estudo não deve ser generalizado para toda a Região Metropolitana.
+
+## Documentação técnica
+O Notebook 07 está no repositório privado do projeto:
+https://github.com/flaviogalindoadsenac-art/projeto-integrador-analise-dados-recife/blob/main/notebooks/07_storytelling_chuvas_defesa_civil.ipynb
+
+O acesso depende de autorização ao repositório privado. A página pública é um resumo de comunicação e não contém o banco, dados brutos ou documentação privada.
 
 ## Hospedagem
-O workflow em `.github/workflows/pages.yml` publica pelo GitHub Pages após commits na branch `main`. A publicação anterior foi concluída com sucesso em 19/12/2026. A atualização de 21/12/2026 está em processamento no GitHub Actions; confirmar o sucesso da execução mais recente antes da apresentação.
+O workflow `.github/workflows/pages.yml` publica o conteúdo estático no GitHub Pages após commits na branch `main`.
