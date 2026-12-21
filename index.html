@@ -10,9 +10,43 @@
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 85% 0%,#123a59 0,transparent 42%),linear-gradient(145deg,#06111d,#0a2031 65%,#071522);color:var(--text);font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}a{color:#8bcfff}.wrap{max-width:1160px;margin:auto;padding:22px}.top{display:flex;justify-content:space-between;align-items:center;gap:16px;border-bottom:1px solid var(--line);padding:10px 0 17px}.eyebrow{color:var(--cyan);letter-spacing:.13em;text-transform:uppercase;font-size:.74rem;font-weight:800}.brand{font-weight:800;letter-spacing:.04em}.nav{display:flex;gap:14px;flex-wrap:wrap;font-size:.88rem}.nav a{text-decoration:none;color:#c6dbea}.hero{display:grid;grid-template-columns:300px 1fr;gap:32px;align-items:center;padding:44px 0 30px}.avatar{height:330px;min-height:330px;border:1px solid #31546c;border-radius:24px;overflow:hidden;background:radial-gradient(circle at 50% 22%,#285979,#10283b 55%,#071522);display:grid;place-items:center;position:relative}.avatar svg{width:88%;max-height:300px;filter:drop-shadow(0 18px 20px #020a12aa)}.avatar img{display:block;width:100%;height:100%;max-height:330px;object-fit:contain;object-position:center center}.avatar-tag{position:absolute;bottom:14px;left:12px;right:12px;text-align:center;font-size:.75rem;color:#b9d2e2;background:#071a29d9;border:1px solid #31546c;border-radius:9px;padding:6px}.title{font-size:clamp(2.2rem,5vw,4.1rem);line-height:1.04;letter-spacing:-.04em;margin:9px 0 14px}.subtitle{font-size:1.13rem;color:#c4d7e5;max-width:760px}.role{display:inline-block;border:1px solid #386b8c;color:#a9dcff;border-radius:99px;padding:5px 12px;font-size:.84rem;margin:5px 0 14px}.actions,.topics{display:flex;flex-wrap:wrap;gap:9px;margin-top:16px}button{border:1px solid #35617e;background:#143b57;color:white;border-radius:11px;padding:10px 14px;font:inherit;cursor:pointer}button:hover{background:#1a4e70}button.primary{background:#1677b8;border-color:#3c9bd7}button.secondary{background:#0b2031}.panel{background:linear-gradient(160deg,rgba(16,40,59,.97),rgba(9,28,43,.97));border:1px solid var(--line);border-radius:18px;padding:23px;margin:16px 0;box-shadow:0 14px 38px #020a1225}.section-title{font-size:1.35rem;line-height:1.25;margin:0 0 8px}.muted{color:var(--muted)}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:18px 0}.stat{background:#0a1d2c;border:1px solid var(--line);border-radius:14px;padding:15px}.stat strong{display:block;font-size:1.65rem;color:#fff;line-height:1.3}.stat span{font-size:.82rem;color:var(--muted)}.section-head{display:flex;justify-content:space-between;gap:18px;align-items:flex-start;margin-bottom:12px}.number{font-size:.78rem;color:var(--gold);letter-spacing:.12em;font-weight:800}.chart{width:100%;height:auto;display:block;margin:16px 0 8px;background:#081b29;border:1px solid #1e3d53;border-radius:13px;padding:10px}.chart text{font-family:system-ui,sans-serif;fill:#c7d9e6;font-size:12px}.chart .axis{stroke:#36566c;stroke-width:1}.chart .bar{fill:#48a9ef}.chart .bar2{fill:#72d5e5}.chart .gold{fill:#e4c27b}.chart .label{fill:#edf5fb;font-size:12px}.chart .small{font-size:10px;fill:#a9bfce}.callout{border-left:3px solid var(--cyan);padding:10px 14px;background:#0a2030;border-radius:0 10px 10px 0;color:#d6e7f2;margin-top:12px}.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}.conversation{min-height:120px;background:#071a29;border:1px solid var(--line);border-radius:13px;padding:16px;white-space:pre-wrap}.ask{display:flex;gap:9px;margin-top:12px}.ask input{flex:1;min-width:0;border:1px solid #35546a;background:#071a29;color:white;border-radius:10px;padding:12px;font:inherit}.note{font-size:.84rem;color:var(--muted)}.pill{display:inline-block;border:1px solid var(--line);padding:4px 9px;border-radius:99px;font-size:.76rem;color:var(--muted);margin:3px}.method{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin-top:18px}.step{background:#0a1d2c;border:1px solid var(--line);border-radius:12px;padding:12px;text-align:center;font-size:.86rem}.step b{display:block;color:var(--cyan);font-size:.78rem;margin-bottom:5px}.warning{border:1px solid #745c35;background:#2a2418;border-radius:12px;padding:13px 15px;color:#f0dfba}.good{color:var(--green)}footer{border-top:1px solid var(--line);margin-top:28px;padding:20px 0;color:var(--muted);font-size:.84rem}
 @media(max-width:800px){.wrap{padding:15px}.hero{grid-template-columns:1fr;padding:25px 0}.avatar{height:280px;min-height:250px;max-height:290px}.avatar img{width:100%;height:100%;max-height:280px;object-fit:contain;object-position:center center}.avatar svg{height:235px}.stats{grid-template-columns:repeat(2,1fr)}.grid2{grid-template-columns:1fr}.top{align-items:flex-start;flex-direction:column}.nav{gap:10px}.ask{flex-direction:column}.method{grid-template-columns:1fr 1fr}.section-head{display:block}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Experiência guiada e movimento acessível */
+:root{--glow:0 0 34px rgba(72,169,239,.16)}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;background:radial-gradient(ellipse at 12% 48%,rgba(22,119,184,.10),transparent 35%),radial-gradient(ellipse at 88% 78%,rgba(114,213,229,.08),transparent 32%);animation:ambient 18s ease-in-out infinite alternate}
+@keyframes ambient{from{transform:translate3d(-1%,0,0) scale(1)}to{transform:translate3d(1%,1%,0) scale(1.04)}}
+.reading-progress{position:fixed;z-index:1000;top:0;left:0;width:100%;height:4px;background:#163349}
+.reading-progress span{display:block;width:0;height:100%;background:linear-gradient(90deg,var(--blue),var(--cyan),var(--gold));box-shadow:0 0 14px #48a9ef;transition:width .12s linear}
+.top{position:sticky;top:0;z-index:50;background:rgba(7,21,34,.88);backdrop-filter:blur(14px);margin:0 -22px;padding:12px 22px;border-bottom:1px solid rgba(114,213,229,.18)}
+.hero{min-height:70vh;position:relative}
+.hero:after{content:"";position:absolute;inset:12% -8% auto auto;width:42%;height:65%;pointer-events:none;background:radial-gradient(ellipse,rgba(72,169,239,.13),transparent 68%);filter:blur(14px);z-index:-1}
+.avatar{box-shadow:var(--glow);transition:transform .5s ease,border-color .5s ease}
+.avatar:hover{transform:translateY(-5px);border-color:#72d5e5}
+.panel,.stat,.step{transition:transform .35s ease,border-color .35s ease,box-shadow .35s ease}
+.panel:hover{border-color:#37627c;box-shadow:0 18px 48px #020a1245}
+.stat:hover,.step:hover{transform:translateY(-4px);border-color:#48a9ef;box-shadow:var(--glow)}
+.chart{transition:filter .3s ease,border-color .3s ease}
+.chart:hover{filter:drop-shadow(0 0 12px rgba(72,169,239,.13));border-color:#3d7598}
+[data-reveal]{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
+[data-reveal].is-visible{opacity:1;transform:none}
+.nav a{position:relative;transition:color .2s ease}
+.nav a:after{content:"";position:absolute;left:0;right:100%;bottom:-5px;height:2px;background:var(--cyan);transition:right .25s ease}
+.nav a.active,.nav a:hover{color:#fff}.nav a.active:after,.nav a:hover:after{right:0}
+.guide-dock{position:fixed;z-index:90;left:50%;bottom:16px;transform:translateX(-50%);width:min(620px,calc(100% - 28px));display:flex;align-items:center;gap:10px;padding:10px 12px;border:1px solid #37627c;border-radius:16px;background:rgba(5,18,29,.92);backdrop-filter:blur(16px);box-shadow:0 16px 48px #0008}
+.guide-dock button{padding:8px 12px;white-space:nowrap}
+.guide-meta{flex:1;min-width:0}.guide-meta strong{display:block;font-size:.8rem;color:#eaf6ff}.guide-meta span{display:block;color:var(--muted);font-size:.72rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.guide-track{height:3px;background:#24465e;border-radius:99px;margin-top:5px;overflow:hidden}.guide-track span{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--blue),var(--cyan));transition:width .3s ease}
+.guide-dock button:disabled{opacity:.35;cursor:not-allowed}
+@media(max-width:600px){.top{margin:0 -15px;padding:10px 15px}.hero{min-height:auto}.guide-dock{bottom:8px;gap:6px;padding:8px}.guide-dock button{font-size:.78rem;padding:8px}.guide-meta span{font-size:.66rem}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}[data-reveal]{opacity:1;transform:none}}
 </style>
 </head>
-<body><main class="wrap">
+<body><div class="reading-progress" aria-hidden="true"><span id="reading-progress-fill"></span></div>
+<nav class="guide-dock" aria-label="Navegação da apresentação guiada">
+<button type="button" id="guide-prev" class="secondary" aria-label="Etapa anterior">←</button>
+<div class="guide-meta"><strong id="guide-count">Explore a apresentação</strong><span id="guide-name">Avance pelas etapas ou navegue livremente pela página.</span><div class="guide-track"><span id="guide-fill"></span></div></div>
+<button type="button" id="guide-next" class="primary">Começar →</button>
+</nav><main class="wrap">
 <header class="top"><div><div class="eyebrow">Projeto Integrador · Análise de Dados</div><div class="brand">CHUVAS E REGISTROS DA DEFESA CIVIL · RECIFE</div></div><nav class="nav" aria-label="Navegação principal"><a href="#projeto">Projeto</a><a href="#analises">Análises</a><a href="#metodo">Metodologia</a><a href="#perguntas">Perguntas</a></nav></header>
 
 <section class="hero" id="projeto">
@@ -152,8 +186,44 @@ function speak(text){
 }
 function ask(q){const a=respond(q);box.textContent=a;speak(a)}
 document.getElementById('start').onclick=()=>{const t='Olá! Seja bem-vinda e bem-vindo à apresentação do Projeto Integrador de Análise de Dados sobre chuvas e registros da Defesa Civil no Recife. Este estudo reúne duas fontes públicas complementares: as medições de chuva do CEMADEN e os registros administrativos da Defesa Civil municipal. Os dados foram organizados e tratados com Python e SQLite. Ao longo da apresentação, vamos percorrer cinco análises: a evolução mensal dos registros, os tipos de ocorrência, a distribuição territorial por bairro, a cobertura das estações pluviométricas e a relação exploratória entre chuva e registros da Defesa Civil. Mais do que apresentar números, a proposta é explicar o que eles permitem observar — e também o que não permitem afirmar. As limitações de cobertura, os dados ausentes e a diferença entre associação estatística e causalidade serão considerados em toda a interpretação. Vamos começar.';box.textContent=t;speak(t)};
-document.getElementById('stop').onclick=()=>{if('speechSynthesis'in window)window.speechSynthesis.cancel()};\ndocument.getElementById('pause').onclick=()=>{if('speechSynthesis'in window&&speechSynthesis.speaking)speechSynthesis.pause()};\ndocument.getElementById('resume').onclick=()=>{if('speechSynthesis'in window&&speechSynthesis.paused)speechSynthesis.resume()};
+document.getElementById('stop').onclick=()=>{if('speechSynthesis'in window)window.speechSynthesis.cancel()};
+document.getElementById('pause').onclick=()=>{if('speechSynthesis'in window&&speechSynthesis.speaking)speechSynthesis.pause()};
+document.getElementById('resume').onclick=()=>{if('speechSynthesis'in window&&speechSynthesis.paused)speechSynthesis.resume()};
 document.querySelectorAll('[data-q]').forEach(b=>b.onclick=()=>ask(b.dataset.q));
 document.getElementById('ask').onsubmit=e=>{e.preventDefault();const q=document.getElementById('question').value.trim();if(q){ask(q);document.getElementById('question').value=''}};
 document.getElementById('listen').onclick=()=>{const SR=window.SpeechRecognition||window.webkitSpeechRecognition;if(!SR){document.getElementById('voice-status').textContent='Reconhecimento de fala indisponível neste navegador. Digite sua pergunta.';return}const r=new SR();r.lang='pt-BR';r.onresult=e=>{const q=e.results[0][0].transcript;document.getElementById('question').value=q;ask(q)};r.onerror=()=>document.getElementById('voice-status').textContent='Não foi possível captar a fala. Digite sua pergunta.';r.start()};
+
+
+/* Camada de experiência: progresso, revelação suave e navegação guiada */
+(function(){
+ const progress=document.getElementById('reading-progress-fill');
+ const panels=[...document.querySelectorAll('.hero, #analises > .panel, main > .panel')];
+ const prev=document.getElementById('guide-prev'),next=document.getElementById('guide-next');
+ const count=document.getElementById('guide-count'),name=document.getElementById('guide-name'),fill=document.getElementById('guide-fill');
+ const titles=panels.map((p,i)=>p.querySelector('h1,h2')?.textContent?.replace(/\s+/g,' ').trim()||('Etapa '+(i+1)));
+ let active=0;
+ function update(i){
+  active=Math.max(0,Math.min(panels.length-1,i));
+  count.textContent='Etapa '+(active+1)+' de '+panels.length;
+  name.textContent=titles[active];
+  fill.style.width=((active+1)/panels.length*100)+'%';
+  prev.disabled=active===0;next.textContent=active===panels.length-1?'Voltar ao início ↑':'Próxima →';
+  document.querySelectorAll('.nav a').forEach(a=>a.classList.toggle('active',panels[active].id && a.getAttribute('href')==='#'+panels[active].id));
+ }
+ function go(i){update(i);panels[active].scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'});}
+ prev.addEventListener('click',()=>go(active-1));
+ next.addEventListener('click',()=>go(active===panels.length-1?0:active+1));
+ const observer=('IntersectionObserver'in window)?new IntersectionObserver(entries=>{
+  entries.forEach(e=>{if(e.isIntersecting){const i=panels.indexOf(e.target);if(i>=0)update(i)}});
+ },{rootMargin:'-32% 0px -48% 0px',threshold:0}):null;
+ panels.forEach(p=>{p.setAttribute('data-reveal','');if(observer)observer.observe(p)});
+ document.querySelectorAll('.stat').forEach(card=>card.setAttribute('data-reveal',''));
+ if('IntersectionObserver'in window){
+  const reveal=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('is-visible');reveal.unobserve(e.target)}}),{threshold:.12});
+  document.querySelectorAll('[data-reveal]').forEach(el=>reveal.observe(el));
+ }else document.querySelectorAll('[data-reveal]').forEach(el=>el.classList.add('is-visible'));
+ function onScroll(){const max=document.documentElement.scrollHeight-innerHeight;progress.style.width=(max>0?scrollY/max*100:0)+'%'}
+ addEventListener('scroll',onScroll,{passive:true});onScroll();update(0);
+ document.addEventListener('keydown',e=>{if(['INPUT','TEXTAREA','SELECT'].includes(document.activeElement?.tagName))return;if(e.altKey&&e.key==='ArrowRight'){e.preventDefault();go(active+1)}if(e.altKey&&e.key==='ArrowLeft'){e.preventDefault();go(active-1)}});
+})();
 </script></body></html>
