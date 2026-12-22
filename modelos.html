@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Modelos do Projeto Integrador de Análise de Dados: arquitetura ETL e modelo lógico integrado de Defesa Civil e CEMADEN.">
+<title>Modelos do Projeto · Recife</title>
+<style>
+:root{color-scheme:dark;--bg:#071521;--panel:#102638;--line:#29475b;--ink:#edf5fa;--muted:#afc3d0;--blue:#9bcce6;--green:#b7dec8;--gold:#f1d7a1;--rose:#e8c1c1}
+*{box-sizing:border-box}body{margin:0;background:linear-gradient(160deg,#081b2a,#071521 55%,#0d2635);color:var(--ink);font:16px/1.55 system-ui,-apple-system,Segoe UI,sans-serif}
+main{max-width:1180px;margin:auto;padding:36px 22px 64px}header{padding:18px 0 28px;border-bottom:1px solid var(--line);margin-bottom:28px}
+.kicker{letter-spacing:.16em;text-transform:uppercase;color:var(--blue);font-size:.75rem;font-weight:700}
+h1{font-size:clamp(2rem,5vw,3.3rem);line-height:1.08;margin:10px 0}
+.sub{color:var(--muted);max-width:780px}
+section{margin:30px 0 42px}.section-head{display:flex;align-items:end;justify-content:space-between;gap:16px;flex-wrap:wrap}
+h2{font-size:1.45rem;margin:0 0 6px}.desc{color:var(--muted);margin:0 0 16px}
+.card{background:#0c2030;border:1px solid var(--line);border-radius:18px;padding:18px;overflow:auto}
+svg{display:block;width:100%;height:auto;min-width:760px}
+svg text{font-family:system-ui,sans-serif;fill:#102638}
+svg .white{fill:#f1f6fa}svg .small{font-size:13px}svg .tiny{font-size:11px}svg .head{font-size:17px;font-weight:750}svg .label{font-size:13px;font-weight:700}
+.legend{display:flex;gap:14px;flex-wrap:wrap;margin:14px 0;color:var(--muted);font-size:.85rem}
+.dot{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px}
+.pill{border:1px solid var(--line);border-radius:999px;padding:5px 10px;color:var(--blue);font-size:.8rem}
+.inventory{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:16px}
+.item{border:1px solid var(--line);border-radius:12px;padding:13px;background:#0a1c2a}
+.item b{display:block;color:var(--blue);font-size:.76rem;letter-spacing:.08em}.item strong{display:block;font-size:1.35rem;margin:5px 0}.item p{margin:0;color:var(--muted);font-size:.82rem}
+.note{color:var(--muted);font-size:.9rem;margin-top:14px}
+footer{border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:.85rem}
+@media(max-width:720px){main{padding:24px 14px}.inventory{grid-template-columns:repeat(2,minmax(0,1fr))}.card{padding:10px}}
+@media print{body{background:#fff;color:#172b39}.card,.item{background:#fff;break-inside:avoid}.sub,.desc,.note,footer{color:#405666}.card{overflow:visible}svg{min-width:0}}
+</style></head>
+<body><main>
+<header><div class="kicker">Projeto Integrador · Análise de Dados</div><h1>Modelos do estudo<br>Chuvas e Defesa Civil · Recife</h1><p class="sub">Esta página reúne exclusivamente os modelos visuais do projeto: o fluxo de dados/ETL e o modelo lógico integrado. Não contém banco SQLite, arquivos brutos, endereços ou dados pessoais.</p></header>
+<section><div class="section-head"><div><h2>1. Modelo do processo ETL</h2><p class="desc">Da origem pública à análise, com auditoria e rastreabilidade em cada etapa.</p></div><span class="pill">Fluxo de trabalho</span></div>
+<div class="card"><svg viewBox="0 0 1100 250" role="img" aria-label="Fluxo ETL: fontes, auditoria, transformação, banco SQLite e análise">
+<defs><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#83b5d1"/></marker></defs>
+<g stroke="#83b5d1" stroke-width="3" fill="none" marker-end="url(#arr)"><path d="M205 120H235"/><path d="M415 120H445"/><path d="M625 120H655"/><path d="M835 120H865"/></g>
+<g><rect x="20" y="58" width="185" height="124" rx="16" fill="#b9d8e8"/><text x="112" y="91" text-anchor="middle" class="head">FONTES</text><text x="112" y="119" text-anchor="middle" class="small">CEMADEN</text><text x="112" y="141" text-anchor="middle" class="small">Defesa Civil</text><text x="112" y="161" text-anchor="middle" class="tiny">arquivos CSV</text></g>
+<g><rect x="235" y="58" width="180" height="124" rx="16" fill="#c9e4d8"/><text x="325" y="91" text-anchor="middle" class="head">AUDITORIA</text><text x="325" y="119" text-anchor="middle" class="small">estrutura · volumes</text><text x="325" y="141" text-anchor="middle" class="small">integridade · qualidade</text><text x="325" y="161" text-anchor="middle" class="tiny">hashes e rastreio</text></g>
+<g><rect x="445" y="58" width="180" height="124" rx="16" fill="#f1dfb5"/><text x="535" y="91" text-anchor="middle" class="head">TRANSFORMAÇÃO</text><text x="535" y="119" text-anchor="middle" class="small">Python · Pandas</text><text x="535" y="141" text-anchor="middle" class="small">STG · dimensões · fatos</text><text x="535" y="161" text-anchor="middle" class="tiny">padronização</text></g>
+<g><rect x="655" y="58" width="180" height="124" rx="16" fill="#e6c9c9"/><text x="745" y="91" text-anchor="middle" class="head">ARMAZENAMENTO</text><text x="745" y="119" text-anchor="middle" class="small">SQLite</text><text x="745" y="141" text-anchor="middle" class="small">15 tabelas físicas</text><text x="745" y="161" text-anchor="middle" class="tiny">validações</text></g>
+<g><rect x="865" y="58" width="215" height="124" rx="16" fill="#b9d8e8"/><text x="972" y="91" text-anchor="middle" class="head">ANÁLISE</text><text x="972" y="119" text-anchor="middle" class="small">SQL · Python</text><text x="972" y="141" text-anchor="middle" class="small">Notebook 07 · gráficos</text><text x="972" y="161" text-anchor="middle" class="tiny">storytelling</text></g>
+<text x="550" y="220" text-anchor="middle" class="small white">O banco original permanece privado; a apresentação utiliza resultados agregados.</text></svg></div></section>
+<section><div class="section-head"><div><h2>2. Modelo lógico integrado</h2><p class="desc">Estrutura de 15 tabelas, separando as granularidades da Defesa Civil e do CEMADEN.</p></div><span class="pill">15 tabelas físicas</span></div>
+<div class="card"><svg viewBox="0 0 1100 720" role="img" aria-label="Diagrama do modelo lógico com 3 tabelas staging, 9 dimensões, 2 fatos e 1 tabela de qualidade, relacionamentos um para muitos">
+<defs><marker id="rel" markerWidth="9" markerHeight="9" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#719bb4"/></marker></defs>
+<!-- STG -->
+<rect x="18" y="20" width="1064" height="112" rx="14" fill="#d8eaf3" stroke="#6e9db8" stroke-width="2"/>
+<text x="38" y="48" class="head">STAGING · 3 tabelas</text>
+<g class="small"><rect x="40" y="65" width="300" height="48" rx="8" fill="#fff"/><text x="190" y="94" text-anchor="middle">stg_defesa_civil_2022</text><rect x="400" y="65" width="300" height="48" rx="8" fill="#fff"/><text x="550" y="94" text-anchor="middle">stg_defesa_civil_2024</text><rect x="760" y="65" width="300" height="48" rx="8" fill="#fff"/><text x="910" y="94" text-anchor="middle">stg_cemaden_pluviometria</text></g>
+<text x="550" y="155" text-anchor="middle" class="tiny white">Entrada e rastreabilidade por arquivo, hash e linha de origem · sem FKs para fatos</text>
+<!-- relationship lines behind nodes -->
+<g stroke="#719bb4" stroke-width="2" fill="none" marker-end="url(#rel)">
+<path d="M170 260 C170 330 360 320 360 420"/><path d="M430 260 C430 330 400 340 400 420"/><path d="M690 260 C690 330 440 340 440 420"/><path d="M950 260 C950 330 480 340 480 420"/>
+<path d="M170 355 C170 385 520 380 520 420"/><path d="M430 355 C430 385 560 380 560 420"/><path d="M690 355 C690 385 600 380 600 420"/><path d="M950 355 C950 385 640 380 640 420"/>
+<path d="M850 260 C850 390 900 390 900 420"/><path d="M900 485 V555"/>
+</g>
+<!-- dimensions -->
+<rect x="18" y="178" width="1064" height="185" rx="14" fill="#dceee3" stroke="#75a88c" stroke-width="2"/>
+<text x="38" y="207" class="head">DIMENSÕES · 9 tabelas</text>
+<g class="small">
+<rect x="38" y="225" width="195" height="48" rx="8" fill="#fff"/><text x="135" y="254" text-anchor="middle">dim_data</text>
+<rect x="250" y="225" width="195" height="48" rx="8" fill="#fff"/><text x="347" y="254" text-anchor="middle">dim_regional</text>
+<rect x="462" y="225" width="195" height="48" rx="8" fill="#fff"/><text x="559" y="254" text-anchor="middle">dim_bairro</text>
+<rect x="674" y="225" width="195" height="48" rx="8" fill="#fff"/><text x="771" y="254" text-anchor="middle">dim_localidade</text>
+<rect x="886" y="225" width="176" height="48" rx="8" fill="#fff"/><text x="974" y="254" text-anchor="middle">dim_ocorrencia</text>
+<rect x="38" y="293" width="195" height="48" rx="8" fill="#fff"/><text x="135" y="322" text-anchor="middle">dim_solicitacao</text>
+<rect x="250" y="293" width="195" height="48" rx="8" fill="#fff"/><text x="347" y="322" text-anchor="middle">dim_grau_risco</text>
+<rect x="462" y="293" width="195" height="48" rx="8" fill="#fff"/><text x="559" y="322" text-anchor="middle">dim_tipo_acao</text>
+<rect x="674" y="293" width="388" height="48" rx="8" fill="#fff"/><text x="868" y="322" text-anchor="middle">dim_cemaden_estacao</text>
+</g>
+<!-- facts -->
+<rect x="18" y="400" width="700" height="145" rx="14" fill="#f5e7c9" stroke="#b79c61" stroke-width="2"/>
+<text x="38" y="429" class="head">FATOS · 2 tabelas</text>
+<rect x="40" y="447" width="310" height="78" rx="9" fill="#fff"/><text x="195" y="477" text-anchor="middle" class="label">fato_atendimento_</text><text x="195" y="498" text-anchor="middle" class="label">defesa_civil</text>
+<rect x="380" y="447" width="310" height="78" rx="9" fill="#fff"/><text x="535" y="477" text-anchor="middle" class="label">fato_cemaden_</text><text x="535" y="498" text-anchor="middle" class="label">pluviometria</text>
+<rect x="742" y="400" width="340" height="145" rx="14" fill="#f0dada" stroke="#b98282" stroke-width="2"/>
+<text x="762" y="429" class="head">QUALIDADE · 1 tabela</text>
+<rect x="765" y="447" width="294" height="78" rx="9" fill="#fff"/><text x="912" y="477" text-anchor="middle" class="label">qualidade_cemaden_</text><text x="912" y="498" text-anchor="middle" class="label">estacao_mes</text>
+<text x="550" y="605" text-anchor="middle" class="small white">Dimensões → fatos: relacionamentos 1:N (um para muitos)</text>
+<text x="550" y="633" text-anchor="middle" class="small white">dim_cemaden_estacao → fato_cemaden_pluviometria e qualidade_cemaden_estacao_mes</text>
+<text x="550" y="673" text-anchor="middle" class="tiny white">STG preserva origem; fatos mantêm granularidades distintas; não há vínculo automático estação–bairro.</text>
+</svg></div>
+<div class="legend"><span><i class="dot" style="background:#d8eaf3"></i>Staging</span><span><i class="dot" style="background:#dceee3"></i>Dimensões</span><span><i class="dot" style="background:#f5e7c9"></i>Fatos</span><span><i class="dot" style="background:#f0dada"></i>Qualidade</span></div>
+<div class="inventory">
+<div class="item"><b>STAGING</b><strong>3</strong><p>Entradas preservadas e rastreáveis.</p></div>
+<div class="item"><b>DIMENSÕES</b><strong>9</strong><p>Data, território, classificações e estação.</p></div>
+<div class="item"><b>FATOS</b><strong>2</strong><p>Atendimentos e leituras pluviométricas.</p></div>
+<div class="item"><b>QUALIDADE</b><strong>1</strong><p>Cobertura CEMADEN por estação e mês.</p></div>
+</div>
+<p class="note">As dimensões se relacionam aos fatos com cardinalidade 1:N. A dimensão de data participa da fato da Defesa Civil em dois papéis: data do registro e data da ação. As datas ausentes permanecem sem chave estrangeira. O modelo não presume que uma estação represente um bairro.</p>
+</section>
+<footer>Flavio Rodrigues Galindo · Curso Análise de Dados · Recife, Pernambuco</footer>
+</main></body></html>
