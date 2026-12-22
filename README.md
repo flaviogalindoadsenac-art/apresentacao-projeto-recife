@@ -57,3 +57,9 @@ O acesso depende de autorização ao repositório privado. A página pública é
 
 ## Hospedagem
 O workflow `.github/workflows/pages.yml` publica o conteúdo estático no GitHub Pages após commits na branch `main`.
+
+## Mensagem de encerramento
+
+Página complementar de agradecimento à instrutora Wanessa Nicolly e aos colegas da turma, com identidade visual alinhada à apresentação principal e narração opcional pelo navegador:
+
+https://flaviogalindoadsenac-art.github.io/apresentacao-projeto-recife/encerramento.html
